@@ -104,8 +104,8 @@ The frontend is configured to connect to the Medusa backend at `http://localhost
 
 ### Authentication
 The application uses API keys for authentication:
-- **API Key**: `d0d76c9c3b2a454eafc0452a5ef51b0a30e06729661d999c566a5f9fe3549c7d`
-- **Publishable Key**: `pk_af9c9f6b73e15610569fd037ccdb3fa987df283cd5688085`
+- **API Key**: ``
+- **Publishable Key**: ``
 
 ## 📱 Application Features
 
