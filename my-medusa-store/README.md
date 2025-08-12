@@ -84,7 +84,7 @@ A powerful e-commerce backend built with Medusa.js, providing a complete headles
    Create a `.env` file in the root directory:
    ```env
    NODE_ENV=development
-   DATABASE_URL=postgres://postgres:subbu2051@localhost:5432/medusa-store
+   DATABASE_URL=postgres://postgres:yourpassword@localhost:5432/medusa-store
    REDIS_URL=redis://localhost:6379
    JWT_SECRET=your_jwt_secret_here
    COOKIE_SECRET=your_cookie_secret_here
@@ -423,22 +423,6 @@ Response:
 - **Filtering**: Efficient data filtering
 - **Compression**: Response compression
 
-## 🔄 Integration
-
-### Payment Providers
-- **Stripe**: Credit card processing
-- **PayPal**: PayPal integration
-- **Custom Providers**: Custom payment gateways
-
-### Shipping Providers
-- **FedEx**: FedEx shipping
-- **UPS**: UPS shipping
-- **Custom Providers**: Custom shipping methods
-
-### External Services
-- **Email Services**: Transactional emails
-- **SMS Services**: Order notifications
-- **Analytics**: Usage analytics
 
 ## 🐛 Troubleshooting
 
